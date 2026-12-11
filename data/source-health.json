@@ -2,73 +2,73 @@
   "motogp-news": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
-    "runsSinceNew": 2,
-    "lastNewAt": "2026-12-04T12:54:44.540Z"
+    "runsSinceNew": 0,
+    "lastNewAt": "2026-12-11T13:38:18.627Z"
   },
   "worldsbk-news": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
     "runsSinceNew": 0,
-    "lastNewAt": "2026-12-09T09:35:31.296Z"
+    "lastNewAt": "2026-12-11T13:38:18.627Z"
   },
   "speedweek-motogp": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
     "runsSinceNew": 0,
-    "lastNewAt": "2026-12-09T09:35:31.296Z"
+    "lastNewAt": "2026-12-11T13:38:18.627Z"
   },
   "lta-coe-motorcycle": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
-    "runsSinceNew": 0,
+    "runsSinceNew": 1,
     "lastNewAt": "2026-12-09T09:35:31.296Z"
   },
   "modenas-emos": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
-    "runsSinceNew": 3,
+    "runsSinceNew": 4,
     "lastNewAt": "2026-12-02T20:01:29.096Z"
   },
   "rideapart": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
     "runsSinceNew": 0,
-    "lastNewAt": "2026-12-09T09:35:31.296Z"
+    "lastNewAt": "2026-12-11T13:38:18.627Z"
   },
   "visordown": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
     "runsSinceNew": 0,
-    "lastNewAt": "2026-12-09T09:35:31.296Z"
+    "lastNewAt": "2026-12-11T13:38:18.627Z"
   },
   "honda-global-news": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
-    "runsSinceNew": 0,
+    "runsSinceNew": 1,
     "lastNewAt": "2026-12-09T09:35:31.296Z"
   },
   "lianglunshijie-industry": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
-    "runsSinceNew": 1,
+    "runsSinceNew": 2,
     "lastNewAt": "2026-12-07T06:08:50.179Z"
   },
   "eicma": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
-    "runsSinceNew": 3,
-    "lastNewAt": "2026-12-02T20:01:29.096Z"
+    "runsSinceNew": 0,
+    "lastNewAt": "2026-12-11T13:38:18.627Z"
   },
   "kompas-otomotif": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
     "runsSinceNew": 0,
-    "lastNewAt": "2026-12-09T09:35:31.296Z"
+    "lastNewAt": "2026-12-11T13:38:18.627Z"
   },
   "lianglunshijie-news": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
     "runsSinceNew": 0,
-    "lastNewAt": "2026-12-09T09:35:31.296Z"
+    "lastNewAt": "2026-12-11T13:38:18.627Z"
   }
 }
