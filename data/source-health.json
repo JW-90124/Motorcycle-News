@@ -1,79 +1,74 @@
 {
   "motogp-news": {
-    "consecutiveErrors": 1,
+    "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
-    "runsSinceNew": 1,
-    "lastNewAt": "2026-12-25T04:36:49.095Z",
-    "lastError": "HTTP 401 for https://www.motogp.com/en/news"
+    "runsSinceNew": 0,
+    "lastNewAt": "2027-01-01T05:19:35.403Z"
   },
   "worldsbk-news": {
-    "consecutiveErrors": 1,
+    "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
-    "runsSinceNew": 2,
-    "lastNewAt": "2026-12-23T04:45:17.156Z",
-    "lastError": "HTTP 401 for https://www.worldsbk.com/en/news"
+    "runsSinceNew": 0,
+    "lastNewAt": "2027-01-01T05:19:35.403Z"
   },
   "speedweek-motogp": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
     "runsSinceNew": 0,
-    "lastNewAt": "2026-12-30T04:54:16.169Z"
+    "lastNewAt": "2027-01-01T05:19:35.403Z"
   },
   "lta-coe-motorcycle": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
-    "runsSinceNew": 2,
+    "runsSinceNew": 3,
     "lastNewAt": "2026-12-25T04:36:49.095Z"
   },
   "modenas-emos": {
-    "consecutiveErrors": 1,
+    "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
-    "runsSinceNew": 10,
-    "lastNewAt": "2026-12-02T20:01:29.096Z",
-    "lastError": "HTTP 403 for https://modenas.my/news&event/press-release"
+    "runsSinceNew": 0,
+    "lastNewAt": "2027-01-01T05:19:35.403Z"
   },
   "rideapart": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
     "runsSinceNew": 0,
-    "lastNewAt": "2026-12-30T04:54:16.169Z"
+    "lastNewAt": "2027-01-01T05:19:35.403Z"
   },
   "visordown": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
     "runsSinceNew": 0,
-    "lastNewAt": "2026-12-30T04:54:16.169Z"
+    "lastNewAt": "2027-01-01T05:19:35.403Z"
   },
   "honda-global-news": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
-    "runsSinceNew": 3,
+    "runsSinceNew": 4,
     "lastNewAt": "2026-12-23T04:45:17.156Z"
   },
   "lianglunshijie-industry": {
-    "consecutiveErrors": 1,
+    "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
-    "runsSinceNew": 1,
-    "lastNewAt": "2026-12-25T04:36:49.095Z",
-    "lastError": "fetch failed"
+    "runsSinceNew": 0,
+    "lastNewAt": "2027-01-01T05:19:35.403Z"
   },
   "eicma": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
-    "runsSinceNew": 0,
+    "runsSinceNew": 1,
     "lastNewAt": "2026-12-30T04:54:16.169Z"
   },
   "kompas-otomotif": {
     "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
     "runsSinceNew": 0,
-    "lastNewAt": "2026-12-30T04:54:16.169Z"
+    "lastNewAt": "2027-01-01T05:19:35.403Z"
   },
   "lianglunshijie-news": {
-    "consecutiveErrors": 1,
+    "consecutiveErrors": 0,
     "consecutiveEmpty": 0,
     "runsSinceNew": 0,
-    "lastNewAt": "2026-12-28T04:44:15.953Z",
-    "lastError": "fetch failed"
+    "lastNewAt": "2027-01-01T05:19:35.403Z"
   }
 }
